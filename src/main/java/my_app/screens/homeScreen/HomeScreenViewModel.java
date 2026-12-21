@@ -8,7 +8,7 @@ import megalodonte.base.components.ScreenComponent;
 import megalodonte.base.state.State;
 import megalodonte.components.layout_components.Container;
 import megalodonte.props.ContainerProps;
-import megalodonte.base.route.v2.ScreenContextInterface;
+import megalodonte.base.route.ScreenContextInterface;
 import my_app.core.AppRoutes;
 import my_app.domain.components.Components;
 import my_app.screens.dashboardScreen.DashboardScreen;

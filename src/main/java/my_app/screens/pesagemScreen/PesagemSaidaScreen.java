@@ -3,7 +3,7 @@ package my_app.screens.pesagemScreen;
 import megalodonte.base.components.Component;
 import megalodonte.components.Text;
 import megalodonte.props.TextProps;
-import megalodonte.base.route.v2.ScreenContextInterface;
+import megalodonte.base.route.ScreenContextInterface;
 
 /**
  * Pesagem de saída — digite a placa e os dados da última entrada são puxados. A entrada

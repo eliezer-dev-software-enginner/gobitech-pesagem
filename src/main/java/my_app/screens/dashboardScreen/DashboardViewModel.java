@@ -5,7 +5,7 @@ import megalodonte.application.ErrorReporter;
 import megalodonte.base.UI;
 import megalodonte.base.async.Async;
 import megalodonte.base.state.State;
-import megalodonte.base.route.v2.ScreenContextInterface;
+import megalodonte.base.route.ScreenContextInterface;
 import megalodonte.utils.ThrowingSupplier;
 import my_app.core.events.EventBus;
 import my_app.core.events.PreferenciasEvent;

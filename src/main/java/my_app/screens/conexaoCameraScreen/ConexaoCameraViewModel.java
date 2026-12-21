@@ -3,7 +3,7 @@ package my_app.screens.conexaoCameraScreen;
 import megalodonte.base.UI;
 import megalodonte.base.async.Async;
 import megalodonte.base.state.State;
-import megalodonte.base.route.v2.ScreenContextInterface;
+import megalodonte.base.route.ScreenContextInterface;
 import my_app.db.models.ConexaoCameraModel;
 import my_app.db.services.ConexaoCameraService;
 import my_app.domain.components.Components;

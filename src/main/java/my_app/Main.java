@@ -14,7 +14,7 @@ import megalodonte.base.UI;
 import megalodonte.base.async.Async;
 import megalodonte.base.route.RouteTable;
 import megalodonte.base.theme.ThemeManager;
-import megalodonte.router.v5.Router;
+import megalodonte.router.Router;
 import my_app.core.InitialRouteResolver;
 import my_app.core.Themes;
 import my_app.db.DB;

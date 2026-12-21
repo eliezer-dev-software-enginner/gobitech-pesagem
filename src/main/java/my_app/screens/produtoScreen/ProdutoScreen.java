@@ -10,7 +10,7 @@ import megalodonte.components.layout_components.Column;
 import megalodonte.props.ColumnProps;
 import megalodonte.props.SimpleTableProps;
 import megalodonte.props.TextProps;
-import megalodonte.base.route.v2.ScreenContextInterface;
+import megalodonte.base.route.ScreenContextInterface;
 import my_app.core.AppRoutes;
 import my_app.db.models.ProdutoModel;
 import my_app.domain.ContratoTelaCrudV3;

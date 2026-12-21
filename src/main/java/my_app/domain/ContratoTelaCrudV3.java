@@ -22,7 +22,7 @@ import megalodonte.props.CardProps;
 import megalodonte.props.ColumnProps;
 import megalodonte.props.ContainerProps;
 import megalodonte.props.RowProps;
-import megalodonte.base.route.v2.ScreenContextInterface;
+import megalodonte.base.route.ScreenContextInterface;
 import my_app.core.Identifier;
 import my_app.db.models.EmpresaModel;
 import my_app.domain.components.Components;

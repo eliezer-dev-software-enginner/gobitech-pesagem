@@ -2,10 +2,10 @@ package my_app.domain;
 
 import megalodonte.ComputedState;
 import megalodonte.application.ErrorReporter;
-import megalodonte.base.route.v2.ScreenContextInterface;
+import megalodonte.base.route.ScreenContextInterface;
 import megalodonte.base.state.State;
 import megalodonte.utils.ThrowingSupplier;
-import megalodonte.v2.ListState;
+import megalodonte.ListState;
 import my_app.core.Identifier;
 
 import java.util.concurrent.atomic.AtomicBoolean;

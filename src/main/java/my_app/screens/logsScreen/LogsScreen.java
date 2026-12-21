@@ -17,7 +17,7 @@ import megalodonte.props.ContainerProps;
 import megalodonte.props.InputProps;
 import megalodonte.props.RowProps;
 import megalodonte.props.TextProps;
-import megalodonte.base.route.v2.ScreenContextInterface;
+import megalodonte.base.route.ScreenContextInterface;
 
 public class LogsScreen implements ScreenComponent {
     private final LogsScreenViewModel vm;

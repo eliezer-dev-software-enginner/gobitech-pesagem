@@ -12,7 +12,7 @@ import megalodonte.components.layout_components.Row;
 import megalodonte.components.layout_components.Stack;
 import megalodonte.props.ContainerProps;
 import megalodonte.props.RowProps;
-import megalodonte.base.route.v2.ScreenContextInterface;
+import megalodonte.base.route.ScreenContextInterface;
 import my_app.core.AppRoutes;
 import my_app.domain.SessaoUsuario;
 
