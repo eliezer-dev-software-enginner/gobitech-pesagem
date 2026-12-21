@@ -1,6 +1,6 @@
 package my_app.screens.pesagemScreen;
 
-import megalodonte.base.route.v2.ScreenContextInterface;
+import megalodonte.base.route.ScreenContextInterface;
 
 /**
  * Pesagem manual — sem leitura da balança em tempo real: o operador digita a Tara e o peso

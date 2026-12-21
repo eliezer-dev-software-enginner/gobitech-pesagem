@@ -3,7 +3,7 @@ package my_app.screens.usuarioScreen;
 import megalodonte.base.state.State;
 import megalodonte.base.UI;
 import megalodonte.base.async.Async;
-import megalodonte.base.route.v2.ScreenContextInterface;
+import megalodonte.base.route.ScreenContextInterface;
 import my_app.core.AppRoutes;
 import my_app.db.models.UsuarioModel;
 import my_app.db.services.UsuarioService;

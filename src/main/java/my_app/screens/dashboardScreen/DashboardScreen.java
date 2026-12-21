@@ -12,8 +12,8 @@ import megalodonte.components.layout_components.Container;
 import megalodonte.components.layout_components.FlowRow;
 import megalodonte.components.layout_components.Row;
 import megalodonte.props.*;
-import megalodonte.base.route.v2.ScreenContextInterface;
-import megalodonte.v2.Show;
+import megalodonte.base.route.ScreenContextInterface;
+import megalodonte.Show;
 import my_app.domain.components.Components;
 
 public class DashboardScreen implements ScreenComponent {

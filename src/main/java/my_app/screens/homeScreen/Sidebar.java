@@ -18,7 +18,7 @@ import megalodonte.components.layout_components.Column;
 import megalodonte.props.ButtonProps;
 import megalodonte.props.ColumnProps;
 import megalodonte.props.ImageProps;
-import megalodonte.v2.Show;
+import megalodonte.Show;
 import my_app.core.AppRoutes;
 import my_app.domain.components.Components;
 import org.kordamp.ikonli.Ikon;

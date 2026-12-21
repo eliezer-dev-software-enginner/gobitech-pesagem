@@ -2,7 +2,7 @@ package my_app.core;
 
 import megalodonte.base.route.Route;
 import megalodonte.base.route.RouteProps;
-import megalodonte.router.v5.Router;
+import megalodonte.router.Router;
 import my_app.Main;
 import my_app.SplashScreen;
 import my_app.screens.clienteScreen.AddOrEditClienteScreen;

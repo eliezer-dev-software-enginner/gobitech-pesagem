@@ -22,7 +22,7 @@ import megalodonte.props.FlowRowProps;
 import megalodonte.props.ImageProps;
 import megalodonte.props.RowProps;
 import megalodonte.props.TextProps;
-import megalodonte.base.route.v2.ScreenContextInterface;
+import megalodonte.base.route.ScreenContextInterface;
 import my_app.domain.components.Components;
 
 public class ConexaoCameraScreen implements ScreenComponent {

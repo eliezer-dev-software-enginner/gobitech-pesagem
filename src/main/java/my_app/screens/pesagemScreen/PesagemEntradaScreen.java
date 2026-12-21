@@ -1,6 +1,6 @@
 package my_app.screens.pesagemScreen;
 
-import megalodonte.base.route.v2.ScreenContextInterface;
+import megalodonte.base.route.ScreenContextInterface;
 
 /** Pesagem de entrada — form completo com leitura da balança. */
 public class PesagemEntradaScreen extends PesagemFormScreen {
